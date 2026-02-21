@@ -1,23 +1,29 @@
-import { useState } from "react";
-import Index from "./components/Kevin/Index";
-import "../kevin.css";
+// import { useState } from "react";
+// import Welcome from "./components/primeirocomponente/welcome";
+// import "./components/primeirocomponente/welcome.css"
 
-const App = () =>{
+import Contador from "./components/contador/contador.jsx";
 
-  const contar = () =>{
-    setContador(contador + 1);
-  }
-  
-  const [contador, setContador] = useState(0);
+// const App = () =>{
 
+//   return(
+//     <>
+//     <Welcome nome= 'kevin' idade= "19" cor='blue' corFundo= "red" estiloTexto= 'class1' dados= "true"/>
+//     <Welcome nome= 'Wallace' idade= "20" cor= 'red' corFundo= "black" estiloTexto= 'class2' dados="false"x  />
+//     <Welcome nome= 'Luis' idade = "25" cor= 'green' corFundo= "gray" estiloTexto= "class1" dados= "true" />
+//     <input>
+//     </input>
+//     </>
+//   )
+// }
+
+// export default App;
+
+
+export default function App(){
   return(
     <>
-    <p>{contador}</p>
-    <button style={{height: 20, width: 30, fontFamily: 'arial', fontSize: 14}}onClick={contar}> </button>
-    <Index/>
+    <Contador/>
     </>
   )
-  
-  }
-
-export default App;
+}
